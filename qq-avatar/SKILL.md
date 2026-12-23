@@ -1,7 +1,7 @@
 ---
 name: qq-avatar
 description: 获取 QQ 用户头像：看看某人或自己的头像长什么样、评价头像、把头像发出来、拿头像改图或当参考图。
-version: 1.0.0
+version: 1.1.0
 tags: [qq, 头像, avatar]
 ---
 
@@ -9,8 +9,9 @@ tags: [qq, 头像, avatar]
 
 https://q.qlogo.cn/headimg_dl?dst_uin=QQ号&spec=640&img_type=jpg
 
+- 发头像：不用工具也不用下载，回复里直接写 [image,url=填好的网址,summary=头像]，图就发出去了。
 - 看头像：把网址交给看图工具（vision_understanding），看过再评价。
-- 发头像、拿去改图：把网址当图片地址用。
+- 拿头像改图、当参考图：把网址填进改图工具的图片参数。
 - 刚换过头像、看到的还是旧的：网址末尾加 &t=当前时间。
 
 先确认那个号真是 QQ 号：
