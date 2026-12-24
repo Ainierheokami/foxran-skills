@@ -2,6 +2,7 @@
 name: minecraft-server-status
 description: 查 Minecraft（我的世界、MC）服务器的状态：现在多少人在线、谁在玩、开没开、什么版本。Java 版和基岩版都行。
 version: 1.0.0
+foxran: ">=4.19.2"
 tags: [minecraft, 我的世界, mc, 服务器, 在线人数]
 ---
 
